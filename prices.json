@@ -1,83 +1,83 @@
 {
  "v": 1,
- "updated": "2026-12-08T18:57Z",
+ "updated": "2026-12-09T21:33Z",
  "unit": "per litre, local currency",
  "countries": {
   "AT": {
    "cur": "EUR",
-   "petrol": 1.531,
-   "diesel": 1.901,
-   "date": "2026-11-30",
+   "petrol": 1.649,
+   "diesel": 1.991,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "BE": {
    "cur": "EUR",
-   "petrol": 1.6808,
-   "diesel": 2.148,
-   "date": "2026-11-30",
+   "petrol": 1.6986,
+   "diesel": 2.1214,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "BG": {
    "cur": "EUR",
-   "petrol": 1.5895,
-   "diesel": 1.8155,
-   "date": "2026-11-30",
+   "petrol": 1.4273,
+   "diesel": 1.7576,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "CY": {
    "cur": "EUR",
-   "petrol": 1.5516,
-   "diesel": 1.9403,
-   "date": "2026-11-30",
+   "petrol": 1.5042,
+   "diesel": 1.9098,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "CZ": {
    "cur": "CZK",
-   "petrol": 37.2958,
-   "diesel": 41.873,
-   "date": "2026-11-30",
+   "petrol": 37.6947,
+   "diesel": 41.8891,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "DE": {
    "cur": "EUR",
-   "petrol": 1.927,
-   "diesel": 2.105,
-   "date": "2026-11-30",
+   "petrol": 1.933,
+   "diesel": 2.101,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "DK": {
    "cur": "DKK",
-   "petrol": 17.3707,
-   "diesel": 17.2007,
-   "date": "2026-11-30",
+   "petrol": 15.3716,
+   "diesel": 14.7016,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "EE": {
    "cur": "EUR",
-   "petrol": 1.645,
-   "diesel": 1.946,
-   "date": "2026-11-30",
+   "petrol": 1.682,
+   "diesel": 1.955,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "ES": {
    "cur": "EUR",
-   "petrol": 1.4972,
-   "diesel": 1.7315,
-   "date": "2026-11-30",
+   "petrol": 1.4627,
+   "diesel": 1.695,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "FI": {
    "cur": "EUR",
-   "petrol": 1.9673,
-   "diesel": 2.3509,
-   "date": "2026-11-30",
+   "petrol": 2.0614,
+   "diesel": 2.4719,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "FR": {
    "cur": "EUR",
-   "petrol": 1.9593,
-   "diesel": 2.0193,
-   "date": "2026-11-30",
+   "petrol": 1.9604,
+   "diesel": 2.0104,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "GB": {
@@ -89,114 +89,114 @@
   },
   "GR": {
    "cur": "EUR",
-   "petrol": 1.885,
-   "diesel": 1.927,
-   "date": "2026-11-30",
+   "petrol": 1.881,
+   "diesel": 1.909,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "HR": {
    "cur": "EUR",
-   "petrol": 1.5852,
-   "diesel": 1.9154,
-   "date": "2026-11-30",
+   "petrol": 1.5735,
+   "diesel": 1.8391,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "HU": {
    "cur": "HUF",
-   "petrol": 569.5096,
-   "diesel": 682.3434,
-   "date": "2026-11-30",
+   "petrol": 576.6024,
+   "diesel": 679.8162,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "IE": {
    "cur": "EUR",
-   "petrol": 1.8274,
-   "diesel": 2.0137,
-   "date": "2026-11-30",
+   "petrol": 1.772,
+   "diesel": 1.9609,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "IT": {
    "cur": "EUR",
-   "petrol": 1.9276,
-   "diesel": 2.1897,
-   "date": "2026-11-30",
+   "petrol": 1.8953,
+   "diesel": 2.1713,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "LT": {
    "cur": "EUR",
-   "petrol": 1.6841,
-   "diesel": 2.1306,
-   "date": "2026-11-30",
+   "petrol": 1.6513,
+   "diesel": 2.0978,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "LU": {
    "cur": "EUR",
-   "petrol": 1.559,
-   "diesel": 1.871,
-   "date": "2026-11-30",
+   "petrol": 1.604,
+   "diesel": 1.831,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "LV": {
    "cur": "EUR",
-   "petrol": 1.6732,
-   "diesel": 1.8932,
-   "date": "2026-11-30",
+   "petrol": 1.6846,
+   "diesel": 1.8962,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "MT": {
    "cur": "EUR",
    "petrol": 1.34,
    "diesel": 1.21,
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "NL": {
    "cur": "EUR",
-   "petrol": 2.1037,
-   "diesel": 2.1963,
-   "date": "2026-11-30",
+   "petrol": 2.138,
+   "diesel": 2.1502,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "PL": {
    "cur": "PLN",
-   "petrol": 5.6747,
-   "diesel": 6.964,
-   "date": "2026-11-30",
+   "petrol": 5.9091,
+   "diesel": 7.0914,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "PT": {
    "cur": "EUR",
-   "petrol": 1.823,
-   "diesel": 1.986,
-   "date": "2026-11-30",
+   "petrol": 1.843,
+   "diesel": 1.98,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "RO": {
    "cur": "RON",
-   "petrol": 8.9572,
-   "diesel": 10.3121,
-   "date": "2026-11-30",
+   "petrol": 8.9444,
+   "diesel": 10.2286,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "SE": {
    "cur": "SEK",
-   "petrol": 14.8743,
-   "diesel": 20.0481,
-   "date": "2026-11-30",
+   "petrol": 18.2611,
+   "diesel": 22.9692,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "SI": {
    "cur": "EUR",
-   "petrol": 1.4346,
-   "diesel": 1.7771,
-   "date": "2026-11-30",
+   "petrol": 1.409,
+   "diesel": 1.709,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "SK": {
    "cur": "EUR",
-   "petrol": 1.535,
-   "diesel": 1.803,
-   "date": "2026-11-30",
+   "petrol": 1.533,
+   "diesel": 1.802,
+   "date": "2026-12-07",
    "src": "EU Weekly Oil Bulletin"
   },
   "US": {
