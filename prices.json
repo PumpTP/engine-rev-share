@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-16T02:34Z",
+ "updated": "2026-12-22T14:29Z",
  "unit": "per litre, local currency",
  "countries": {
   "AT": {
@@ -82,9 +82,9 @@
   },
   "GB": {
    "cur": "GBP",
-   "petrol": 1.506,
-   "diesel": 1.8474,
-   "date": "2026-12-14",
+   "petrol": 1.483,
+   "diesel": 1.817,
+   "date": "2026-12-21",
    "src": "UK DESNZ"
   },
   "GR": {
