@@ -188,8 +188,6 @@ async function draw(t) {
     let v = value; while (g.measureText(v).width > colW - 16 && v.length > 3) v = v.slice(0, -1);
     g.fillText(v, X, Y + 54);
   });
-  g.fillStyle = "#1f78d1"; g.font = "700 30px -apple-system, Roboto, sans-serif"; g.textAlign = "right";
-  g.fillText("ENGINE REV", W - 64, MAPH + 70);
   return { cv, missing };
 }
 
